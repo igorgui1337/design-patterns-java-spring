@@ -32,7 +32,7 @@ Além da estrutura do desafio, incluí tratamento de CEP no service:
 ```bash
 git clone https://github.com/igorgui1337/design-patterns-java-spring.git
 cd design-patterns-java-spring
-./mvnw spring-boot:run
+mvn spring-boot:run
 ```
 
 A API sobe em `http://localhost:8080`.
